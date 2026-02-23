@@ -1,0 +1,16 @@
+{
+  "name": "assignment_day15",
+  "version": "1.0.0",
+  "description": "User and Product CRUD API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Siddharth Nehere",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "mongoose": "^8.23.0"
+  }
+}
